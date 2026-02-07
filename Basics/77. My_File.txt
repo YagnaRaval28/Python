@@ -1,0 +1,37 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "f6e120d0-9e05-4c62-978c-39c1059fe4d5",
+   "metadata": {},
+   "source": [
+    "##### To run txt file using \"python 77. My_File.txt\" command in cmd"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "13af3d6a-a381-47cf-b542-3375d5b8af56",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "\n",
+    "a=5\n",
+    "b=6\n",
+    "res=a+b\n",
+    "print(res)"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "",
+   "name": ""
+  },
+  "language_info": {
+   "name": ""
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
